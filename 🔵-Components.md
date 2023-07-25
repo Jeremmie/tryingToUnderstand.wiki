@@ -1,6 +1,6 @@
 # 🌗Night Mode
 
-* [react](https://react.dev/), [tailwindcss](https://tailwindcss.com/) *
+_[react](https://react.dev/), [tailwindcss](https://tailwindcss.com/)_
 
 
 
