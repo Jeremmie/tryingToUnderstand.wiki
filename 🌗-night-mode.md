@@ -1,14 +1,14 @@
-# 🌗 Night Mode
+# 🌗Night Mode
 
-*[react](https://react.dev/), [tailwindcss](https://tailwindcss.com/)*
+*[[react](https://react.dev/)](https://react.dev/), [[tailwindcss](https://tailwindcss.com/)](https://tailwindcss.com/)*
 
 
 
-### configurer le night mode:
+### 🎯 configurer le night mode:
 
 1. Faire l'animation sur After Effect
 
-2. Exporter avec [Bodymovin](https://aescripts.com/bodymovin/)
+2. Exporter avec [[Bodymovin](https://aescripts.com/bodymovin/)](https://aescripts.com/bodymovin/)
 
 3. importer le fichier "name.json" dans /src
 
@@ -67,4 +67,13 @@
    }
    ```
 
-   
+
+
+
+
+#### 🔗 useful Links:
+
+- [[react docs](https://react.dev/)](https://react.dev/)
+- [[tailwindcss](https://tailwindcss.com/)](https://tailwindcss.com/)
+- [[npm lottie-react](https://www.npmjs.com/package/lottie-react)](https://www.npmjs.com/package/lottie-react)
+- [[lottie-react docs](https://lottiereact.com/)](https://lottiereact.com/)
