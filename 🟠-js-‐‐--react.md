@@ -134,6 +134,10 @@ useEffect(() =>{
 
 # 💭useRef()
 
+*[infos](https://threejs-journey.com/lessons/first-react-application#references-with-the-useref-hook)*
+
+
+
 useRef permet de séléctionner un élément
 
 ```react
@@ -153,7 +157,7 @@ export default function Clicker({keyName, color, increment}){
 }
 ```
 
-*permet d'appeler '<button />'* 
+*permet d'appeler 'button'* 
 
 
 
