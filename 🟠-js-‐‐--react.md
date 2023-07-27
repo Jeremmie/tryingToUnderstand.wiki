@@ -55,3 +55,64 @@ Faire une array dans le JSX:
 
 ------
 
+# 🧠useMemo
+
+*[infos](https://threejs-journey.com/lessons/first-react-application#solution-2-with-usememo)*
+
+useMemo permet de ne pas changer des éléments, même si ils sont re-rendus.
+
+
+
+ex:
+
+```react
+export default function App({clickersCount, children}){
+
+    const [count, setCount] = useState(0)
+
+    return <>
+
+    {/*code*/}
+
+    {[...Array(clickersCount)].map((value, index) =>
+        <Clicker
+            key={index}
+            increment={increment}
+            keyName={`count${index}`}
+            color={`hsl(${Math.random() * 360 }deg, 100%, 70%)`}
+        />
+    )}
+```
+
+ici, à chaque click, count est re-rendu, et donc change color. Pour empêcher 'color' de changer tout le temps, on peut écrire comme ça:
+
+```react
+export default function App({clickersCount, children}){
+
+    const [count, setCount] = useState(0)
+
+     const colors = useMemo(() => {
+        const colors = []
+        for(let i = 0; i < clickersCount; i++) 
+            colors.push(`hsl(${Math.random() * 360 }deg, 100%, 70%)`)
+
+        return colors
+    }, [clickersCount])
+
+    return <>
+
+    {/*code*/}
+
+    {[...Array(clickersCount)].map((value, index) =>
+        <Clicker
+            key={index}
+            increment={increment}
+            keyName={`count${index}`}
+            color={colors[index]}
+        />
+    )}
+```
+
+*tous les éléments dans le [] n'empêcherons pas de re-rendre la fonctions (dans ce cas, clickersCount rechange les couleurs)*
+
+***
