@@ -39,6 +39,19 @@ On peut ensuite appeler 'index':
 
 ![](https://i.ibb.co/py6vQSw/image-20230727183948064.png)
 
+Faire une array dans le JSX:
+
+```react
+{[...Array(clickersCount)].map((value, index) =>
+        <Clicker
+            increment={increment}
+            keyName="countA"
+            color={`hsl(${Math.random() * 360 }deg, 100%, 70%)`}
+        />
+    )}
+```
+
+***!IMPORTANT! pour avoir accès au 'index', il faut obligatoirement suivre l'ordre: 'value, index'***
 
 ------
 
