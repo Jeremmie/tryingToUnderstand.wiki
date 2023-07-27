@@ -59,6 +59,7 @@ Faire une array dans le JSX:
 
 *[infos](https://threejs-journey.com/lessons/first-react-application#solution-2-with-usememo)*
 
+
 useMemo permet de ne pas changer des éléments, même si ils sont re-rendus.
 
 
