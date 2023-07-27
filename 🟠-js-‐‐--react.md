@@ -21,8 +21,7 @@ Pour ensuite pouvoir le passer dans un '.map()'
         console.log('value')
     })
 ```
-
-![image-20230727183630260](C:\Users\Jérémie\AppData\Roaming\Typora\typora-user-images\image-20230727183630260.png)
+![](![](https://i.ibb.co/py6vQSw/image-20230727183948064.png))
 
 *le log 'value' est appelé 4x*
 
@@ -38,7 +37,7 @@ On peut ensuite appeler 'index':
     })
 ```
 
-![image-20230727183948064](C:\Users\Jérémie\AppData\Roaming\Typora\typora-user-images\image-20230727183948064.png)
+![](https://i.ibb.co/JkkTgRr/image-20230727183630260.png)
 
 ------
 
