@@ -2,17 +2,27 @@
 
 
 
-**🎯 comment écrire une loop avec react:**
+#### 🎯[comment écrire une loop avec react](https://threejs-journey.com/lessons/first-react-application#loop):
 
-On ne peut pas écrire de loop avec réact. La solution est de faire une array et d'utiliser '.map()'
+Il faut faire un array :
 
 ```react
-const tempArray = ['a', 'b', 'c']
-
-tempArray.map((value) =>{
-	console.log(value)
-})
+const tempArray = [...Array(someting)]
 ```
+
+
+
+Pour ensuite pouvoir le passer dans un '.map()'
+
+```react
+    const tempArray = [...Array(clickersCount)]
+    
+    tempArray.map(() =>{
+        console.log('value')
+    })
+```
+
+
 
 ------
 
