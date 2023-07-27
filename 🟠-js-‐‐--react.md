@@ -21,7 +21,7 @@ Pour ensuite pouvoir le passer dans un '.map()'
         console.log('value')
     })
 ```
-![](![](https://i.ibb.co/py6vQSw/image-20230727183948064.png))
+![](https://i.ibb.co/py6vQSw/image-20230727183948064.png)
 
 *le log 'value' est appelé 4x*
 
