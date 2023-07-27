@@ -117,3 +117,44 @@ export default function App({clickersCount, children}){
 *tous les éléments dans le [] n'empêcherons pas de re-rendre la fonctions (dans ce cas, clickersCount rechange les couleurs)*
 
 ***
+
+# 🪄useEffect()
+
+
+
+```react
+useEffect(() =>{
+        {/*code*/}
+    }, [])
+```
+
+*si il n'y a rien dans le '[]' la fonction ne se fera qu'au premier rendu*
+
+***
+
+# 💭useRef()
+
+useRef permet de séléctionner un élément
+
+```react
+import { useRef} from "react"
+
+export default function Clicker({keyName, color, increment}){
+
+    const buttonRef = useRef()
+    
+ {/*code*/}
+
+    return <div>
+         {/*code*/}
+        <button ref={buttonRef} onClick={ buttonClick }>Click me</button>
+    </div>
+
+}
+```
+
+*permet d'appeler '<button />'* 
+
+
+
+***
