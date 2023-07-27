@@ -1,6 +1,6 @@
 # ♾️Loop
 
-*[[infos](https://threejs-journey.com/lessons/first-react-application#loop)](https://threejs-journey.com/lessons/first-react-application#loop)*
+*[infos](https://threejs-journey.com/lessons/first-react-application#loop)*
 
 
 
@@ -25,3 +25,4 @@ Pour ensuite pouvoir le passer dans un '.map()'
 
 
 ------
+
