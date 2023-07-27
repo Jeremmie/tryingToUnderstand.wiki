@@ -2,7 +2,7 @@
 
 
 
-#### 🎯[comment écrire une loop avec react](https://threejs-journey.com/lessons/first-react-application#loop):
+**🎯[[comment écrire une loop avec react](https://threejs-journey.com/lessons/first-react-application#loop)](https://threejs-journey.com/lessons/first-react-application#loop):**
 
 Il faut faire un array :
 
@@ -25,4 +25,3 @@ Pour ensuite pouvoir le passer dans un '.map()'
 
 
 ------
-
