@@ -162,3 +162,46 @@ export default function Clicker({keyName, color, increment}){
 
 
 ***
+# 📽️useframe()
+
+[infos](https://threejs-journey.com/lessons/first-r3f-application#animate)
+
+
+
+useFrame() permet d'animer des objets
+
+```react
+cubeRef = useRef()
+
+useFrame(()=>{
+        cubeRef.current.rotation.y += 0.5
+    })
+
+return
+<mesh ref={cubeRef} position-x={2} rotation-y={Math.PI * 0.25} scale={1.5} > // meme si l'animation est utilisée, on peut 																					définir une rotation à l'objet
+      <boxGeometry />
+      <meshBasicMaterial color='mediumpurple'/>
+</mesh>
+```
+
+
+
+Pour utiliser Delta time *(l'animation se joue à la même vitesse qu'importe le frame rate de l'écran)* : 
+
+```react
+cubeRef = useRef()
+
+useFrame((state, delta)=>{
+        cubeRef.current.rotation.y += delta
+    })
+
+return
+<mesh ref={cubeRef} position-x={2} rotation-y={Math.PI * 0.25} scale={1.5} > // meme si l'animation est utilisée, on peut 																					définir une rotation à l'objet
+      <boxGeometry />
+      <meshBasicMaterial color='mediumpurple'/>
+</mesh>
+```
+
+
+
+***
