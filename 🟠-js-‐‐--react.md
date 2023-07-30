@@ -205,3 +205,124 @@ return
 
 
 ***
+
+# ⏫extend
+
+
+
+extend permet de convertir un élément threeJS en élément R3F
+
+```react
+import { extend, useFrame } from "@react-three/fiber"
+import { useRef } from "react"
+import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
+
+
+    return <>
+        <orbitControls />
+    </>
+}
+```
+
+*impossible car 'OrbitControls' ne fait pas partie de R3F*
+
+
+
+avec extend, on peut écrire comme ça:
+
+```react
+import { extend, useFrame } from "@react-three/fiber"
+import { useRef } from "react"
+import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
+
+extend({OrbitControls}) // définit que OrbitControls(nom) = OrbitControls(élément de 'three') 
+
+export default function Experience(){
+    
+    return <>
+        <orbitControls />
+    </>
+}
+```
+
+
+
+
+
+***
+
+# 🛠️Leva
+
+*[infos](https://github.com/pmndrs/leva)*
+
+
+
+setup:
+
+```react
+import { useControls } from 'leva'
+
+export default function Experience()
+{
+
+    const {position, color, visible} = useControls({
+        position: {
+        	{/*code*/}    
+        },
+        color: 'orange',
+        visible: true
+
+    })
+    
+
+    return <>
+        <mesh position={ position }>
+            <sphereGeometry />
+            <meshStandardMaterial color="orange" />
+        </mesh>
+
+    </>
+}
+```
+
+
+
+dans index:
+
+```react
+<Leva {/*collapsed*/} />
+```
+
+cache par défault
+
+
+
+***
+
+# 📈r3f-perf
+
+*[infos](https://github.com/utsuboco/r3f-perf)*
+
+
+
+set-up:
+
+```react
+import { useControls } from 'leva'
+import { Perf } from 'r3f-perf'
+
+export default function Experience()
+{
+
+    const {perfVisible} = useControls({
+        perfVisible: false
+    })    
+
+    return <>
+    	<Perf position='top-left' />
+
+        // {perfVisible ? <Perf position='top-left' /> : null}  --> cache l'option avec liva
+
+    </>
+}
+```
